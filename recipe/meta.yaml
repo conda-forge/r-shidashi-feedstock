@@ -3,7 +3,7 @@
 
 package:
   name: r-shidashi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 927a82d361e97f6e156cd16e0174812f4134bcc1c64836f6bab696af37b0befd
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
